@@ -26,8 +26,7 @@ A modern, fully responsive personal portfolio website built with **HTML**, **CSS
 > Add screenshots or a GIF of your portfolio here.
 
 ## 🚀 Live Demo
-
-> Link
+> https://bhartiprp0cf.github.io/prince-bharti-portfolio/
 
 ## 📄 License
 
